@@ -53,7 +53,7 @@ function FooterComponent() {
     { name: 'Twitter', icon: Twitter, href: 'https://x.com/vikalpgroup' },
     { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/vikalpahd/' },
     { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/vikalpahd' },
-    { name: 'YouTube', icon: Youtube, href: 'https://youtube.com/vikalpahd' },
+    { name: 'YouTube', icon: Youtube, href: 'https://youtube.com/@vikalpahd' },
   ];
 
   return (
