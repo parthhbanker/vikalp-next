@@ -21,7 +21,7 @@ function TopbarComponent() {
     { name: 'Twitter', icon: Twitter, url: 'https://x.com/vikalpgroup', ariaLabel: 'Visit our Twitter profile' },
     { name: 'Instagram', icon: Instagram, url: 'https://instagram.com/vikalpahd', ariaLabel: 'Visit our Instagram page' },
     { name: 'LinkedIn', icon: Linkedin, url: 'https://www.linkedin.com/in/vikalpahd/', ariaLabel: 'Visit our LinkedIn page' },
-    { name: 'YouTube', icon: Youtube, url: 'https://youtube.com/vikalpgroup', ariaLabel: 'Visit our YouTube channel' },
+    { name: 'YouTube', icon: Youtube, url: 'https://youtube.com/vikalpahd', ariaLabel: 'Visit our YouTube channel' },
   ];
 
   const handleSocialClick = useCallback((name: string, url: string) => {
