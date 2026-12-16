@@ -1,6 +1,6 @@
 'use client';
 
-import { memo } from 'react';
+import { memo, use } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
@@ -263,10 +263,11 @@ function CTASection() {
   );
 }
 
-function ProgramDetailPage({ params }: { params: { slug: string } }) {
+function ProgramDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = use(params);
   // Mock data - replace with actual data fetching
   const program = {
-    slug: params.slug,
+    slug,
     title: "Bhoomi Producers' Collective",
     tagline: "Empowering indigenous communities through sustainable agroforestry",
     category: "Community Empowerment",
